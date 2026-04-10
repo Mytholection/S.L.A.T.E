@@ -1,6 +1,10 @@
 # Specification: Natural Theme System with Procedural Gradient
 <!-- Auto-generated from specs/006-natural-theme-system/spec.md -->
+<<<<<<< HEAD
 <!-- Generated: 2026-02-07T09:49:48.444057+00:00 -->
+=======
+<!-- Generated: 2026-03-26T00:09:19.044208+00:00 -->
+>>>>>>> 9bf18a4e (feat(slate-athena): sync workspace changes for Mytholection)
 
 | Property | Value |
 |----------|-------|

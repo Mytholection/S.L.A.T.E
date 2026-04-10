@@ -345,6 +345,43 @@ class SlateWorkflowManager:
 
         return result
 
+    def verify_todos_complete(self, target_files: List[str]) -> Dict[str, Any]:
+        """
+        Component 7: Todo Reconciliation Protocol.
+        Scans target files for unresolved TODO/FIXME comments that were added
+        during this task but not completed. Fails the check if found, 
+        forcing the agent to reconcile before marking the task complete.
+        """
+        import re
+        
+        result = {
+            "passed": True,
+            "unresolved_todos": []
+        }
+        
+        todo_pattern = re.compile(r'(?i)(#|//|<!--|\/\*)\s*(TODO|FIXME|HACK)[:-]?\s*(.*)')
+        
+        for file_path in target_files:
+            path = Path(file_path)
+            if not path.exists() or not path.is_file():
+                continue
+                
+            try:
+                content = path.read_text(encoding='utf-8')
+                for i, line in enumerate(content.splitlines(), 1):
+                    match = todo_pattern.search(line)
+                    if match:
+                        result["passed"] = False
+                        result["unresolved_todos"].append({
+                            "file": str(path),
+                            "line": i,
+                            "content": line.strip()
+                        })
+            except Exception as e:
+                logger.error(f"Failed to scan {path} for todos: {e}")
+                
+        return result
+
     def print_status(self):
         """Print formatted workflow status."""
         analysis = self.analyze_tasks()
@@ -394,6 +431,7 @@ def main():
     parser.add_argument("--dry-run", action="store_true", help="Show what cleanup would do")
     parser.add_argument("--enforce", action="store_true", help="Check if new tasks can be accepted")
     parser.add_argument("--json", action="store_true", help="Output as JSON")
+    parser.add_argument("--verify-todos", nargs="+", help="Verify target files for unresolved TODOs before task completion")
 
     args = parser.parse_args()
 
@@ -432,6 +470,19 @@ def main():
                 print(f"   In progress: {result['in_progress_count']}/{result['max_allowed']}")
                 if result["action_required"]:
                     print(f"   Action: {result['action_required']}")
+
+    elif args.verify_todos:
+        result = manager.verify_todos_complete(args.verify_todos)
+        if args.json:
+            print(json.dumps(result, indent=2))
+        else:
+            if result["passed"]:
+                print("[OK] No unresolved TODOs found.")
+            else:
+                print("[X] Unresolved TODOs block completion:")
+                for todo in result["unresolved_todos"]:
+                    print(f"   {todo['file']}:{todo['line']} - {todo['content']}")
+                sys.exit(1)
 
     else:
         parser.print_help()

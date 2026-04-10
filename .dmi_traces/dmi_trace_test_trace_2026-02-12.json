@@ -1,0 +1,48 @@
+{
+  "task_id": "test_trace",
+  "timestamp": "2026-02-12T03:20:56.923861+00:00",
+  "config": {
+    "protect_deep_magic": true,
+    "isolate_empirical": true,
+    "guard_heavy_wizardry": true,
+    "classification_confidence_threshold": 0.7,
+    "risk_score_block_threshold": 75.0,
+    "max_complexity_threshold": 25,
+    "dry_run": true,
+    "enable_symbolic_verification": true,
+    "enable_fuzz_testing": true,
+    "human_approval_required": false,
+    "trace_dir": ".dmi_traces",
+    "magic_inventory_file": ".dmi_magic_inventory.json",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "known_classics_count": 11
+  },
+  "classifications": [
+    {
+      "type": "mundane",
+      "confidence": 1.0,
+      "rationale": "No significant magic patterns detected.",
+      "known_classic": null,
+      "file_path": "test.py"
+    },
+    {
+      "type": "mundane",
+      "confidence": 1.0,
+      "rationale": "No significant magic patterns detected.",
+      "known_classic": null,
+      "file_path": "test.py"
+    }
+  ],
+  "risk": {
+    "overall_score": 15.0,
+    "tier": "low",
+    "blocked": false,
+    "magic_type": "mundane"
+  },
+  "changes": [
+    {
+      "file": "test.py"
+    }
+  ],
+  "dry_run": true
+}

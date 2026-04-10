@@ -1,0 +1,790 @@
+[
+  {
+    "session_id": "f462230d529b",
+    "started": "2026-03-07T16:14:00.250610+00:00",
+    "ended": "2026-03-07T16:14:05.717202+00:00",
+    "turn_count": 1,
+    "summary": "Discussed: Hello, what is your name?",
+    "topics": []
+  },
+  {
+    "session_id": "4da7cd349091",
+    "started": "2026-03-07T16:15:16.497865+00:00",
+    "ended": "2026-03-07T16:15:23.578874+00:00",
+    "turn_count": 2,
+    "summary": "Discussed: What SLATE services are running right now?",
+    "topics": []
+  },
+  {
+    "session_id": "8a34e70081de",
+    "started": "2026-03-07T18:40:18.801895+00:00",
+    "ended": "2026-03-07T18:49:18.818339+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "c04a9aee1cca",
+    "started": "2026-03-07T19:16:42.560593+00:00",
+    "ended": "2026-03-07T19:17:56.242193+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "d8d8426a381b",
+    "started": "2026-03-07T19:18:03.498101+00:00",
+    "ended": "2026-03-07T19:18:35.391684+00:00",
+    "turn_count": 1,
+    "summary": "Discussed: Hello, who are you?",
+    "topics": []
+  },
+  {
+    "session_id": "5a173f6b29b1",
+    "started": "2026-03-07T19:21:13.877315+00:00",
+    "ended": "2026-03-07T19:21:41.474746+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "8f8499b796f6",
+    "started": "2026-03-07T19:43:19.301339+00:00",
+    "ended": "2026-03-07T19:52:19.320670+00:00",
+    "turn_count": 1,
+    "summary": "Discussed: What is 2 + 2? Answer in one short sentence.",
+    "topics": []
+  },
+  {
+    "session_id": "00d34f42e0d0",
+    "started": "2026-03-07T19:58:58.323084+00:00",
+    "ended": "2026-03-07T20:10:15.085267+00:00",
+    "turn_count": 6,
+    "summary": "Discussed: What is 2 + 2? Answer in one short sentence.; What did I just ask you?; Now add 10 to that number.",
+    "topics": []
+  },
+  {
+    "session_id": "cf0f24b89516",
+    "started": "2026-03-07T20:13:08.679610+00:00",
+    "ended": "2026-03-07T20:13:08.764981+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "bfa19278d536",
+    "started": "2026-03-07T20:13:44.262824+00:00",
+    "ended": "2026-03-07T20:22:44.282534+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "e0e4c26d213b",
+    "started": "2026-03-07T20:22:52.356661+00:00",
+    "ended": "2026-03-07T20:31:52.370776+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "43413d1c7ca1",
+    "started": "2026-03-07T20:38:50.689622+00:00",
+    "ended": "2026-03-07T20:47:50.707668+00:00",
+    "turn_count": 6,
+    "summary": "Discussed: My name is Tony and I love building AI systems.; My favorite color is blue and I have two RTX 5070 Ti GPUs.; What is my name, my favorite color, and what GPUs do I have?",
+    "topics": []
+  },
+  {
+    "session_id": "fb771d480288",
+    "started": "2026-03-07T20:47:59.094646+00:00",
+    "ended": "2026-03-07T20:56:59.106791+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "85364e404bc7",
+    "started": "2026-03-07T20:57:06.616259+00:00",
+    "ended": "2026-03-07T21:06:06.639013+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "63aa81289044",
+    "started": "2026-03-07T21:06:25.912638+00:00",
+    "ended": "2026-03-07T21:07:25.149734+00:00",
+    "turn_count": 1,
+    "summary": "Discussed: What is the weather in New York City right now?",
+    "topics": []
+  },
+  {
+    "session_id": "dd282609ec1d",
+    "started": "2026-03-07T21:07:34.157685+00:00",
+    "ended": "2026-03-07T21:07:49.125819+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "50863740a4fd",
+    "started": "2026-03-07T21:07:57.514024+00:00",
+    "ended": "2026-03-07T21:16:57.532717+00:00",
+    "turn_count": 13,
+    "summary": "Discussed: What is the weather in New York City right now?; What is the weather in New York City right now?; Who won the last Super Bowl?; What is 2^64?; Check the GPU status",
+    "topics": [
+      "gpu",
+      "status"
+    ]
+  },
+  {
+    "session_id": "fa374f5fe36e",
+    "started": "2026-03-07T21:17:05.600803+00:00",
+    "ended": "2026-03-07T21:18:10.003302+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "abad5d012fe3",
+    "started": "2026-03-07T21:18:17.144339+00:00",
+    "ended": "2026-03-07T21:33:14.405244+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Can;  you;  give;  me;  the",
+    "topics": [
+      "test",
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "e4ef9bf54b2c",
+    "started": "2026-03-07T21:33:22.037336+00:00",
+    "ended": "2026-03-07T21:42:22.053028+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "b4edaf34ffad",
+    "started": "2026-03-07T21:50:38.657471+00:00",
+    "ended": "2026-03-07T22:00:49.086454+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  wat; ch;  right;  now; .",
+    "topics": []
+  },
+  {
+    "session_id": "3505365bbf88",
+    "started": "2026-03-07T22:00:57.067989+00:00",
+    "ended": "2026-03-07T22:13:38.062879+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Give;  me;  some;  su; gge",
+    "topics": []
+  },
+  {
+    "session_id": "f79fb43df9d1",
+    "started": "2026-03-07T22:13:57.155875+00:00",
+    "ended": "2026-03-07T22:13:57.173913+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "6b2130cff8a6",
+    "started": "2026-03-07T22:14:13.141988+00:00",
+    "ended": "2026-03-07T22:14:13.159421+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "4d9de1f7b3e4",
+    "started": "2026-03-07T22:14:28.224817+00:00",
+    "ended": "2026-03-07T22:14:28.262586+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "0f761076be6b",
+    "started": "2026-03-07T22:14:43.906358+00:00",
+    "ended": "2026-03-07T22:15:27.173190+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "6ddf9dac0fb0",
+    "started": "2026-03-07T22:15:34.800223+00:00",
+    "ended": "2026-03-07T22:16:08.652864+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "942f77af8f64",
+    "started": "2026-03-07T22:16:14.938027+00:00",
+    "ended": "2026-03-07T22:16:21.366258+00:00",
+    "turn_count": 2,
+    "summary": "Discussed: My favorite color is blue and I have a pet hamster named Biscuit",
+    "topics": []
+  },
+  {
+    "session_id": "d61505390906",
+    "started": "2026-03-07T22:16:32.188278+00:00",
+    "ended": "2026-03-07T22:17:38.947097+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "6debef7c843d",
+    "started": "2026-03-07T22:17:46.941486+00:00",
+    "ended": "2026-03-07T22:17:51.103108+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "ba3c17ec8a5d",
+    "started": "2026-03-07T22:17:58.472331+00:00",
+    "ended": "2026-03-07T22:19:42.634323+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "cdf8eab821a0",
+    "started": "2026-03-07T22:19:49.731733+00:00",
+    "ended": "2026-03-07T22:19:57.344350+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "37160bf6ee74",
+    "started": "2026-03-07T22:20:04.858804+00:00",
+    "ended": "2026-03-07T22:24:19.054862+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "38670d064008",
+    "started": "2026-03-07T22:24:26.531632+00:00",
+    "ended": "2026-03-07T22:27:32.881783+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Give;  me;  some;  su; gge",
+    "topics": []
+  },
+  {
+    "session_id": "7d303f588baf",
+    "started": "2026-03-07T22:27:40.511308+00:00",
+    "ended": "2026-03-07T22:36:40.529259+00:00",
+    "turn_count": 2,
+    "summary": "Discussed: Hello, just testing. Reply briefly.; My favorite programming language is Python and I work at a startup called NovaTech.",
+    "topics": []
+  },
+  {
+    "session_id": "437916764507",
+    "started": "2026-03-07T22:36:47.292542+00:00",
+    "ended": "2026-03-07T22:45:47.311785+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "c2f5fe50b914",
+    "started": "2026-03-07T22:45:54.945541+00:00",
+    "ended": "2026-03-07T22:54:54.962303+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "f78518dab84a",
+    "started": "2026-03-07T23:43:07.509802+00:00",
+    "ended": "2026-03-07T23:52:20.207384+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  build;  your;  ro; bot so you can walk around.;  opinion on charity.",
+    "topics": [
+      "build"
+    ]
+  },
+  {
+    "session_id": "4b15da559cb3",
+    "started": "2026-03-08T01:09:33.545639+00:00",
+    "ended": "2026-03-08T01:26:04.344271+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  What you want to explore?;  starez. <noise>;  Athena.;  Hello.",
+    "topics": []
+  },
+  {
+    "session_id": "ba897077124f",
+    "started": "2026-03-08T01:34:05.469099+00:00",
+    "ended": "2026-03-08T01:43:05.484658+00:00",
+    "turn_count": 42,
+    "summary": "Discussed:  When;  does;  most;  Ja; mai",
+    "topics": []
+  },
+  {
+    "session_id": "0731e44ee282",
+    "started": "2026-03-08T01:43:12.678134+00:00",
+    "ended": "2026-03-08T01:52:12.692550+00:00",
+    "turn_count": 0,
+    "summary": "Empty session.",
+    "topics": []
+  },
+  {
+    "session_id": "eeeba17d92c6",
+    "started": "2026-03-10T16:05:48.411369+00:00",
+    "ended": "2026-03-10T16:18:50.456634+00:00",
+    "turn_count": 44,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "f92c03a5554e",
+    "started": "2026-03-10T16:18:57.972911+00:00",
+    "ended": "2026-03-10T16:27:57.982688+00:00",
+    "turn_count": 44,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "95b71b7a6a74",
+    "started": "2026-03-10T16:28:04.046362+00:00",
+    "ended": "2026-03-10T16:37:04.061951+00:00",
+    "turn_count": 44,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "5b1eddf4ebd9",
+    "started": "2026-03-10T16:37:11.300005+00:00",
+    "ended": "2026-03-10T16:46:11.314320+00:00",
+    "turn_count": 44,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "fc5f58a17aff",
+    "started": "2026-03-10T16:46:18.276764+00:00",
+    "ended": "2026-03-10T16:55:18.294050+00:00",
+    "turn_count": 44,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "a5b5ce2bfa32",
+    "started": "2026-03-10T16:55:24.951116+00:00",
+    "ended": "2026-03-10T17:04:24.965080+00:00",
+    "turn_count": 44,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "ce9f17507340",
+    "started": "2026-03-10T17:04:31.645817+00:00",
+    "ended": "2026-03-10T17:13:31.662261+00:00",
+    "turn_count": 44,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "e8ea97203976",
+    "started": "2026-03-10T17:13:38.480578+00:00",
+    "ended": "2026-03-10T17:22:38.491585+00:00",
+    "turn_count": 44,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "b585df5229f3",
+    "started": "2026-03-10T17:22:45.474419+00:00",
+    "ended": "2026-03-10T17:31:45.488853+00:00",
+    "turn_count": 44,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "21428af2967e",
+    "started": "2026-03-10T17:31:52.479503+00:00",
+    "ended": "2026-03-10T17:40:52.494202+00:00",
+    "turn_count": 44,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "b98d0b75b0ee",
+    "started": "2026-03-10T17:40:59.006821+00:00",
+    "ended": "2026-03-10T17:49:59.025380+00:00",
+    "turn_count": 44,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "d165635b0a75",
+    "started": "2026-03-10T17:50:07.821021+00:00",
+    "ended": "2026-03-10T18:02:55.293233+00:00",
+    "turn_count": 48,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "01a752a6e4a8",
+    "started": "2026-03-10T18:03:03.298147+00:00",
+    "ended": "2026-03-10T18:12:03.335103+00:00",
+    "turn_count": 48,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "ba806371c81e",
+    "started": "2026-03-10T18:12:09.951159+00:00",
+    "ended": "2026-03-10T18:21:09.966480+00:00",
+    "turn_count": 48,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "e156d830b1fb",
+    "started": "2026-03-10T18:21:16.994011+00:00",
+    "ended": "2026-03-10T18:30:17.029617+00:00",
+    "turn_count": 48,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "7b0881142147",
+    "started": "2026-03-10T18:30:25.494180+00:00",
+    "ended": "2026-03-10T18:39:25.526429+00:00",
+    "turn_count": 48,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "30e3dd440d9c",
+    "started": "2026-03-10T18:39:33.908134+00:00",
+    "ended": "2026-03-10T18:48:33.930609+00:00",
+    "turn_count": 48,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "4e239ee8bbe0",
+    "started": "2026-03-10T18:48:42.550507+00:00",
+    "ended": "2026-03-10T18:57:42.577819+00:00",
+    "turn_count": 48,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "efb57b408107",
+    "started": "2026-03-10T18:57:51.292560+00:00",
+    "ended": "2026-03-10T19:06:51.324464+00:00",
+    "turn_count": 48,
+    "summary": "Discussed:  run the benchmark test.;  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?",
+    "topics": [
+      "benchmark"
+    ]
+  },
+  {
+    "session_id": "9c27b8a18901",
+    "started": "2026-03-10T19:07:00.071287+00:00",
+    "ended": "2026-03-10T19:22:10.295134+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "db260a8e8ba7",
+    "started": "2026-03-10T19:22:17.273158+00:00",
+    "ended": "2026-03-10T19:31:17.290097+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "0493e07be773",
+    "started": "2026-03-10T19:31:24.289412+00:00",
+    "ended": "2026-03-10T19:40:24.305700+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "0258155ec3bc",
+    "started": "2026-03-10T19:40:31.252790+00:00",
+    "ended": "2026-03-10T19:49:31.267671+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "d42d728a3c66",
+    "started": "2026-03-10T19:49:38.120914+00:00",
+    "ended": "2026-03-10T19:58:38.152712+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "895d078455ef",
+    "started": "2026-03-10T19:58:45.215073+00:00",
+    "ended": "2026-03-10T20:07:45.234520+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "4aa59e9ab6fa",
+    "started": "2026-03-10T20:07:51.773965+00:00",
+    "ended": "2026-03-10T20:16:51.806614+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "84b7a2420bd5",
+    "started": "2026-03-10T20:16:58.157795+00:00",
+    "ended": "2026-03-10T20:25:58.172544+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "a349f119c726",
+    "started": "2026-03-10T20:26:06.316587+00:00",
+    "ended": "2026-03-10T20:35:06.336866+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "b991935ad842",
+    "started": "2026-03-10T20:35:12.485950+00:00",
+    "ended": "2026-03-10T20:44:12.500679+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "32ee324cd164",
+    "started": "2026-03-10T20:44:18.880188+00:00",
+    "ended": "2026-03-10T20:53:18.895101+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "3a82d7851c6e",
+    "started": "2026-03-10T20:53:25.886770+00:00",
+    "ended": "2026-03-10T21:02:25.899991+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "b3d126952c59",
+    "started": "2026-03-10T21:02:32.468666+00:00",
+    "ended": "2026-03-10T21:11:32.485964+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "41981c5c52dc",
+    "started": "2026-03-10T21:11:39.368649+00:00",
+    "ended": "2026-03-10T21:20:39.381595+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "f9ee8987e926",
+    "started": "2026-03-10T21:20:46.216138+00:00",
+    "ended": "2026-03-10T21:29:46.277330+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "badf704dc546",
+    "started": "2026-03-10T21:29:54.112245+00:00",
+    "ended": "2026-03-10T21:38:54.135105+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "81d3cb477a2a",
+    "started": "2026-03-10T21:39:02.685929+00:00",
+    "ended": "2026-03-10T21:48:02.704347+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "f9f40dd284ad",
+    "started": "2026-03-10T21:48:10.595167+00:00",
+    "ended": "2026-03-10T21:57:10.608884+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "c50aad0b3f50",
+    "started": "2026-03-10T21:57:17.933190+00:00",
+    "ended": "2026-03-10T22:06:17.947744+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "3b9a08687271",
+    "started": "2026-03-10T22:06:25.126299+00:00",
+    "ended": "2026-03-10T22:15:25.134099+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "1903f76eb0fc",
+    "started": "2026-03-10T22:15:32.375571+00:00",
+    "ended": "2026-03-10T22:24:32.414943+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "d6b80e881557",
+    "started": "2026-03-10T22:24:39.372461+00:00",
+    "ended": "2026-03-10T22:33:39.386767+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "f205c9fc216d",
+    "started": "2026-03-10T22:33:46.537701+00:00",
+    "ended": "2026-03-10T22:42:46.546680+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "a35725e3c01c",
+    "started": "2026-03-10T22:42:53.356714+00:00",
+    "ended": "2026-03-10T22:51:53.370266+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "5e6e065d2ec0",
+    "started": "2026-03-10T22:52:00.211391+00:00",
+    "ended": "2026-03-10T23:01:00.227942+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "a0b8e90cb593",
+    "started": "2026-03-10T23:01:07.092700+00:00",
+    "ended": "2026-03-10T23:10:07.109033+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "f6251c298b90",
+    "started": "2026-03-10T23:10:14.221122+00:00",
+    "ended": "2026-03-10T23:19:14.243759+00:00",
+    "turn_count": 50,
+    "summary": "Discussed:  Any;  updates?; How much on average should I be going to the doctors a year? how many times a year should i be going to the doctors; Can you explain to me what our local host is?; What do you think of yourself?",
+    "topics": []
+  },
+  {
+    "session_id": "d52ce45124a9",
+    "started": "2026-03-25T23:58:37.016355+00:00",
+    "ended": "2026-03-26T00:16:42.073225+00:00",
+    "turn_count": 50,
+    "summary": "Discussed: But make it about.; I want you to say Tony, what the fuck? really aggressively.; I want you to say Tony; I want you to say Tony, why the fuck not in a really aggressive tone?; I want you to say Tony, why the fuck not? But I want you to slightly pause after you say Tony.",
+    "topics": []
+  },
+  {
+    "session_id": "744b05d80f90",
+    "started": "2026-03-26T00:16:48.473283+00:00",
+    "ended": "2026-03-26T00:25:48.536742+00:00",
+    "turn_count": 50,
+    "summary": "Discussed: But make it about.; I want you to say Tony, what the fuck? really aggressively.; I want you to say Tony; I want you to say Tony, why the fuck not in a really aggressive tone?; I want you to say Tony, why the fuck not? But I want you to slightly pause after you say Tony.",
+    "topics": []
+  },
+  {
+    "session_id": "71e05541924b",
+    "started": "2026-03-26T00:43:41.215980+00:00",
+    "ended": "2026-03-26T01:00:34.973401+00:00",
+    "turn_count": 50,
+    "summary": "Discussed: Open Spotify.; Aproxi.; Open Spotify.; in the like the website.; Aprida.",
+    "topics": [
+      "test"
+    ]
+  },
+  {
+    "session_id": "40154e85a59d",
+    "started": "2026-03-26T01:00:45.392832+00:00",
+    "ended": "2026-03-26T01:09:45.416665+00:00",
+    "turn_count": 50,
+    "summary": "Discussed: Open Spotify.; Aproxi.; Open Spotify.; in the like the website.; Aprida.",
+    "topics": [
+      "test"
+    ]
+  },
+  {
+    "session_id": "7241d6a258b7",
+    "started": "2026-03-26T01:09:55.348176+00:00",
+    "ended": "2026-03-26T01:18:55.364559+00:00",
+    "turn_count": 50,
+    "summary": "Discussed: Open Spotify.; Aproxi.; Open Spotify.; in the like the website.; Aprida.",
+    "topics": [
+      "test"
+    ]
+  }
+]

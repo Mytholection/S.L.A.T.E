@@ -1,0 +1,20 @@
+# SLATE Thermal Policy Configuration
+# Modified: 2026-02-09T22:47:48.003542 | Gemini (Antigravity)
+# Auto-selected based on benchmark results
+# NOTE: All AIs modifying this file must add a dated comment.
+# ────────────────────────────────────────
+
+policy: balanced
+description: "Good performance with thermal protection. Default for most systems."
+
+gpu:
+  power_limit_pct: 85
+  max_temp_c: 85
+  throttle_temp_c: 80
+  fan_curve: auto
+
+# Override per GPU (optional)
+# gpu_overrides:
+#   "NVIDIA GeForce RTX 4090":
+#     power_limit_pct: 90
+#     max_temp_c: 88

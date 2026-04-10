@@ -1,0 +1,80 @@
+{
+  "mode": "emergency",
+  "agent_availability": "minimal",
+  "active_protocols": [
+    "session_start",
+    "code_edit_rules",
+    "security_enforcement",
+    "document_evolution",
+    "local_ai_inference"
+  ],
+  "disabled_protocols": [
+    "ci_cd_dispatch",
+    "semantic_search",
+    "autonomous_loop",
+    "task_creation"
+  ],
+  "active_tools": [
+    "slate_systemStatus",
+    "slate_runtimeCheck",
+    "slate_hardwareInfo",
+    "slate_workflow",
+    "slate_securityAudit",
+    "slate_runCommand",
+    "slate_adaptiveInstructions",
+    "slate_gpuManager",
+    "slate_autonomous",
+    "slate_agentBridge",
+    "slate_orchestrator",
+    "slate_startServices"
+  ],
+  "disabled_tools": [
+    "slate_benchmark",
+    "slate_runProtocol",
+    "slate_devCycle",
+    "slate_planContext",
+    "slate_semanticKernel",
+    "slate_kubernetes",
+    "slate_codeGuidance",
+    "slate_learningProgress",
+    "slate_forkCheck",
+    "slate_runnerStatus",
+    "slate_handoff",
+    "slate_githubModels",
+    "slate_executeWork",
+    "slate_specKit"
+  ],
+  "agent_routing_overrides": {
+    "ALPHA": "suspended",
+    "BETA": "suspended",
+    "GAMMA": "suspended",
+    "DELTA": "suspended",
+    "COPILOT": "suspended"
+  },
+  "priority_directives": [
+    "CRITICAL: K8s cluster is unreachable. Focus on cluster recovery.",
+    "Run 'kubectl cluster-info' to diagnose the issue.",
+    "Check Docker Desktop and Kubernetes are running.",
+    "Do NOT create new tasks until cluster is restored."
+  ],
+  "caution_directives": [
+    "ALL network bindings: 127.0.0.1 ONLY \u2014 never 0.0.0.0",
+    "Blocked patterns: eval(, exec(os, rm -rf /, base64.b64decode"
+  ],
+  "enforcement_rules": [
+    "All code edits MUST include: # Modified: YYYY-MM-DDTHH:MM:SSZ | Author: COPILOT | Change: description",
+    "YAML paths use single quotes to avoid backslash escape issues",
+    "Use encoding='utf-8' when opening files in Python on Windows",
+    "Instructions are append-only living documents \u2014 never overwrite existing behaviors",
+    "K8s ConfigMap is the source of truth for adaptive instructions"
+  ],
+  "k8s_instructions": {
+    "cluster_status": "kubernetes_ready=False, deployments=0/0, pods=0/0",
+    "instruction_source": "k8s:configmap/slate-instructions",
+    "instruction_mode": "emergency",
+    "agent_availability": "minimal",
+    "instruction_controller": "slate-instruction-controller"
+  },
+  "timestamp": "2026-02-12T03:20:42.764276+00:00",
+  "generated_by": "slate-instruction-controller"
+}

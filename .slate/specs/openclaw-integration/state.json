@@ -1,0 +1,12 @@
+{
+  "feature_name": "openclaw-integration",
+  "phase": "execute",
+  "created_at": "2026-03-26T00:14:08.436501+00:00",
+  "updated_at": "2026-03-26T00:18:41.553961+00:00",
+  "requires_approval": false,
+  "approved_phases": [
+    "requirements",
+    "design",
+    "tasks"
+  ]
+}

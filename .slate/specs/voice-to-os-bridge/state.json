@@ -1,0 +1,12 @@
+{
+  "feature_name": "voice-to-os-bridge",
+  "phase": "execute",
+  "created_at": "2026-03-26T00:26:35.513016+00:00",
+  "updated_at": "2026-03-26T00:26:37.387279+00:00",
+  "requires_approval": false,
+  "approved_phases": [
+    "requirements",
+    "design",
+    "tasks"
+  ]
+}

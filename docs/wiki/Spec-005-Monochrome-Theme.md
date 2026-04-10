@@ -1,6 +1,10 @@
 # Specification: Dashboard Monochrome Theme
 <!-- Auto-generated from specs/005-monochrome-theme/spec.md -->
+<<<<<<< HEAD
 <!-- Generated: 2026-02-07T09:49:48.441336+00:00 -->
+=======
+<!-- Generated: 2026-03-26T00:09:19.042540+00:00 -->
+>>>>>>> 9bf18a4e (feat(slate-athena): sync workspace changes for Mytholection)
 
 | Property | Value |
 |----------|-------|

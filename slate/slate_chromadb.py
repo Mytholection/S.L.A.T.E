@@ -79,6 +79,12 @@ COLLECTIONS = {
         "extensions": [".yaml", ".yml", ".json", ".toml"],
         "chunk_size": 400,
     },
+    "slate_agent_memory": {
+        "description": "Persistent memory store for agent learnings and conventions",
+        "dirs": [],  # Managed directly via slate_memory.py, not indexed from files
+        "extensions": [],
+        "chunk_size": 500,
+    },
 }
 
 
